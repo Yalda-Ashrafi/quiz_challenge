@@ -1,5 +1,7 @@
-class Question{
+class Question {
   String questionText;
-  bool answer;
-  Question({required this.questionText, required this.answer});
+  bool questionAnswer;
+
+
+  Question(this.questionText, this.questionAnswer);
 }
